@@ -12,7 +12,7 @@ If using the GPU build, ensure all part files are downloaded into the same folde
 
 <img src="images/windows-7zip-multipart-archive-extraction.png" alt="7-Zip extraction options for the Windows multipart GPU archive" width="400">
 
-Run as administrator. If a warning appears, click **Yes**, or **More info**, then **Run anyway**.
+Select WingSeek.exe and "Run as Administrator". If a warning appears, click **Yes**, or **More info**, then **Run anyway**.
 
 <img src="images/windows-run-wingseek-as-administrator.png" alt="Windows context menu showing Run as administrator for WingSeek" width="400">
 
