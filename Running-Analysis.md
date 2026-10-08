@@ -24,3 +24,9 @@ By default, both **Mask Tuner** and **Motion Tuner** are enabled.
 <img src="images/pipeline-mask-and-motion-tuner-options.png" alt="Mask Tuner and Motion Tuner pipeline toggles" width="692">
 
 These options allow motion detection to be adjusted for each video **before** processing begins. See [[Mask tuner|Mask-Tuner]] and [[Motion tuner|Motion-Tuner]] for details.
+
+---
+
+**Previous:** [[← Analysis settings|Analysis-Settings]]
+
+**Next:** [[Mask tuner →|Mask-Tuner]]
