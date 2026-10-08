@@ -64,3 +64,9 @@ The **Advanced** tab exposes detailed detection and tracking parameters. Use **S
 **Playback Speed** changes preview speed only; it does not affect extraction.
 
 <img src="images/motion-tuner-advanced-detection-settings.png" alt="Motion Tuner Advanced detection and tracking settings" width="300">
+
+---
+
+**Previous:** [[← Mask tuner|Mask-Tuner]]
+
+**Next:** [[Review UI overview →|Reviewing-Detections]]
