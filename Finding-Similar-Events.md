@@ -1,6 +1,6 @@
 # Finding similar events
 
-<img src="images/review-find-similar-events-controls.png" alt="Review UI similarity threshold and Find similar controls" width="50%">
+<img src="images/review-find-similar-events-controls.png" alt="Review UI similarity threshold and Find similar controls" width="571">
 
 Similarity search helps locate events with similar visual appearance and motion patterns within the same video. This can speed up reviewing repeated detections, such as moving vegetation.
 

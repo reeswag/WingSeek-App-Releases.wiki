@@ -6,7 +6,7 @@ WingSeek is free to use. To support the project, please consider submitting clip
 
 The upload link is available in the WingSeek app. You can also open the **[Bat Clip Submission form](https://forms.office.com/e/ADkkb3jiit)** directly.
 
-<img src="images/bat-clip-submission-form.png" alt="Bat Clip Submission form showing the email address, survey date and species or species group fields" width="50%">
+<img src="images/bat-clip-submission-form.png" alt="Bat Clip Submission form showing the email address, survey date and species or species group fields" width="940">
 
 ## Provide clip metadata
 

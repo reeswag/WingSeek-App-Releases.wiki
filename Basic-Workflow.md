@@ -4,15 +4,15 @@
 
 1. **Detect Motion** — Identify motion in the source videos.
 
-   <img src="images/motion-detection-stage-toggle.png" alt="Motion detection pipeline stage toggle" width="20%">
+   <img src="images/motion-detection-stage-toggle.png" alt="Motion detection pipeline stage toggle" width="158">
 
 2. **Analyse Motion (AI classifier)** — Classify tracked events.
 
-   <img src="images/ai-prediction-stage-toggle.png" alt="AI prediction pipeline stage toggle" width="20%">
+   <img src="images/ai-prediction-stage-toggle.png" alt="AI prediction pipeline stage toggle" width="130">
 
 3. **Review and validate detections** — Use the [[Review UI|Reviewing-Detections]] to inspect and label events.
 
-   <img src="images/open-review-ui-button.png" alt="Open the Review UI button" width="20%">
+   <img src="images/open-review-ui-button.png" alt="Open the Review UI button" width="104">
 
 ## How it works
 

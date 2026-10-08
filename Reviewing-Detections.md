@@ -4,17 +4,17 @@ Once processing has completed successfully, the progress bar will read **Complet
 
 ## Open the Review UI
 
-<img src="images/completed-analysis-progress-indicators.png" alt="Analysis progress bars showing completed processing" width="50%">
+<img src="images/completed-analysis-progress-indicators.png" alt="Analysis progress bars showing completed processing" width="993">
 
 Click **Refresh** in the available videos list to display newly processed videos.
 
-<img src="images/available-processed-videos-review-selection.png" alt="Processed videos list and Review UI selection button" width="50%">
+<img src="images/available-processed-videos-review-selection.png" alt="Processed videos list and Review UI selection button" width="993">
 
 Select one or more videos, then click **Review UI** to open the review interface.
 
 ## Interface layout
 
-<img src="images/review-ui-annotated-interface-overview.png" alt="Annotated overview of the WingSeek Review UI interface" width="50%">
+<img src="images/review-ui-annotated-interface-overview.png" alt="Annotated overview of the WingSeek Review UI interface" width="1100">
 
 The Review UI is divided into two main areas:
 

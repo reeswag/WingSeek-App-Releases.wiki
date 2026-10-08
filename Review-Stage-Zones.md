@@ -1,6 +1,6 @@
 # Review-stage zones
 
-<img src="images/review-zones-editor-with-drawn-polygons.png" alt="Review-stage Zones editor showing drawn polygons on a video frame" width="50%">
+<img src="images/review-zones-editor-with-drawn-polygons.png" alt="Review-stage Zones editor showing drawn polygons on a video frame" width="1100">
 
 Click **Zones** to filter events by location or update their tracking classification. The editor opens in **ROI mode** for the current video.
 

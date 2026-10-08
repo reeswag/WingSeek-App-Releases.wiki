@@ -1,6 +1,6 @@
 # Analysis settings
 
-<img src="images/analysis-settings-overview.png" alt="WingSeek analysis settings overview" width="50%">
+<img src="images/analysis-settings-overview.png" alt="WingSeek analysis settings overview" width="993">
 
 ## Input modes
 
@@ -30,7 +30,7 @@ Analyse a single video. Select **Browse** to choose the file, or paste its absol
 
 The processing pipeline generates an output folder containing detection data. By default, this is the `output` folder next to the application.
 
-<img src="images/analysis-output-directory-field.png" alt="Analysis output directory field" width="50%">
+<img src="images/analysis-output-directory-field.png" alt="Analysis output directory field" width="987">
 
 Make sure the output directory:
 
@@ -45,7 +45,7 @@ Make sure the output directory:
 
 **Archive Outputs** is enabled by default on the main interface.
 
-<img src="images/archive-outputs-toggle.png" alt="Archive Outputs toggle" width="50%">
+<img src="images/archive-outputs-toggle.png" alt="Archive Outputs toggle" width="136">
 
 This setting compresses detection outputs into a `.tar` archive to make processing and copying detections to backup drives faster.
 
@@ -53,7 +53,7 @@ This setting compresses detection outputs into a `.tar` archive to make processi
 
 The default bat classifier model is located in the `configs` directory and is loaded automatically.
 
-<img src="images/classifier-model-and-annotation-dictionary-paths.png" alt="Classifier model path and annotation dictionary selectors" width="50%">
+<img src="images/classifier-model-and-annotation-dictionary-paths.png" alt="Classifier model path and annotation dictionary selectors" width="969">
 
 ## Annotation dictionary
 
@@ -76,6 +76,6 @@ You can create custom `.json` lists by copying and editing one of the existing f
 
 ## Motion profiles
 
-<img src="images/custom-motion-profile-selector.png" alt="Custom motion profile selector" width="50%">
+<img src="images/custom-motion-profile-selector.png" alt="Custom motion profile selector" width="970">
 
 Motion settings can be supplied directly via a `.json` file. **These settings apply to every video in the analysis batch.** Profiles can be exported from the [[Motion Tuner|Motion-Tuner]], which is enabled by default.

@@ -24,6 +24,6 @@ Click to add polygon points, then press **Space** to finish the shape. Alternati
 
 ## Heatmap preview
 
-<img src="images/mask-tuner-heatmap-profile-controls.png" alt="Mask Tuner heatmap profile and sampling controls" width="50%">
+<img src="images/mask-tuner-heatmap-profile-controls.png" alt="Mask Tuner heatmap profile and sampling controls" width="1100">
 
 Choose a **Heatmap Profile**, adjust the sampling settings and click **Refresh** to reveal areas of frequent motion and help position masks.

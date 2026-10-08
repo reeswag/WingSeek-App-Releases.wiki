@@ -8,7 +8,7 @@ Tick the checkboxes beside events to include them in an export. To tick several 
 
 ## Export options
 
-<img src="images/review-export-options-dialog.png" alt="Review UI export options dialog for clips and crops" width="50%">
+<img src="images/review-export-options-dialog.png" alt="Review UI export options dialog for clips and crops" width="536">
 
 Click **Export**, choose an output folder and select the required outputs:
 
@@ -43,7 +43,7 @@ Keep the `data` folder intact to reopen the detections and annotations in the Re
 
 > **Keep the source video:** The original video is still required for playback and further exports. Exported clips do not replace it. If the source video has moved, you must supply its location again.
 
-<img src="images/exported-clips-and-analysis-data-folder.png" alt="Folder containing exported video clips, screenshots and data" width="50%">
+<img src="images/exported-clips-and-analysis-data-folder.png" alt="Folder containing exported video clips, screenshots and data" width="729">
 
 ---
 

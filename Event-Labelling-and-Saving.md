@@ -2,7 +2,7 @@
 
 ## Apply labels
 
-<img src="images/review-event-label-selection-controls.png" alt="Review UI event label dropdown and Label button" width="50%">
+<img src="images/review-event-label-selection-controls.png" alt="Review UI event label dropdown and Label button" width="271">
 
 Select an event, choose a label from the dropdown and click **Label**. Available labels come from the selected [[annotation dictionary|Analysis-Settings#annotation-dictionary]], but you can also type a custom label into the field.
 
@@ -12,7 +12,7 @@ During Autoplay, labelling can apply to the tracks visible in the current frame.
 
 ## Remove or add events
 
-<img src="images/review-event-edit-and-annotation-save-controls.png" alt="Review UI Delete, Recycle Bin, New, Undo, Save and Load controls" width="50%">
+<img src="images/review-event-edit-and-annotation-save-controls.png" alt="Review UI Delete, Recycle Bin, New, Undo, Save and Load controls" width="750">
 
 - **Delete:** Move selected events to the Recycle Bin, hiding them from the main table. They can be restored later.
 - **New:** Add an event at the current playback frame to record activity observed manually.
