@@ -79,3 +79,9 @@ You can create custom `.json` lists by copying and editing one of the existing f
 <img src="images/custom-motion-profile-selector.png" alt="Custom motion profile selector" width="970">
 
 Motion settings can be supplied directly via a `.json` file. **These settings apply to every video in the analysis batch.** Profiles can be exported from the [[Motion Tuner|Motion-Tuner]], which is enabled by default.
+
+---
+
+**Previous:** [[← Basic workflow|Basic-Workflow]]
+
+**Next:** [[Running analysis →|Running-Analysis]]
