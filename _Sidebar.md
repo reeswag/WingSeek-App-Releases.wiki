@@ -21,13 +21,13 @@
 
 **Review, label and export**
 
-1. [[Review UI overview|Reviewing-Detections]]
-2. [[Review workflow|Review-Workflow]]
-3. [[Event labelling and saving|Event-Labelling-and-Saving]]
-4. [[Exporting results|Exporting-Results]]
-5. [[Keyboard shortcuts|Review-Keyboard-Shortcuts]]
-6. [[Finding similar events|Finding-Similar-Events]]
-7. [[Review-stage zones|Review-Stage-Zones]]
+- [[Review UI overview|Reviewing-Detections]]
+- [[Review workflow|Review-Workflow]]
+- [[Event labelling and saving|Event-Labelling-and-Saving]]
+- [[Exporting results|Exporting-Results]]
+- [[Keyboard shortcuts|Review-Keyboard-Shortcuts]]
+- [[Finding similar events|Finding-Similar-Events]]
+- [[Review-stage zones|Review-Stage-Zones]]
 
 **Contribute data**
 
