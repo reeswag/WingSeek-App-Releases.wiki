@@ -34,4 +34,4 @@ Double-click the WingSeek executable, or navigate to the extracted directory in 
 
 **Previous:** [[← Home|Home]]
 
-**Next:** [[Initial setup →|Initial-Setup]]
+**Next:** [[Initial setup →|Initial-setup]]
