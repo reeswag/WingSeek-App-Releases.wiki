@@ -18,7 +18,7 @@ Select WingSeek.exe and "Run as Administrator". If a warning appears, click **Ye
 
 ## macOS
 
-Use the bundled [Sentinel app](https://github.com/alienator88/Sentinel) to bypass Gatekeeper restrictions on macOS. This is only required on first launch. Drag and drop all three apps — **WingSeek**, **WingSeek-Extract** and **WingSeek-Predict** — into **Allow unsigned app to launch**.
+Use the bundled [Sentinel app](https://github.com/alienator88/Sentinel) to bypass Gatekeeper restrictions on macOS. This is only required on first launch. Drag and drop all three apps ( **WingSeek**, **WingSeek-Extract** and **WingSeek-Predict** ) into **Allow unsigned app to launch**.
 
 <img src="images/macos-sentinel-allow-unsigned-app.png" alt="Sentinel for macOS allowing an unsigned application to launch" width="400">
 
