@@ -55,7 +55,7 @@ Adjust the image used for motion detection:
 - **CLAHE Contrast Boost:** Enhance local contrast.
 - **Hotter Motion Threshold:** Restrict detection to brighter moving pixels; set to **0** to disable. This setting is applied by default in the Thermal Profile and should be used with hot-white colour profiles where bats are brighter than their background.
 
-<img src="images/motion-tuner-video-enhancement-settings.png" alt="Motion Tuner video enhancement settings" width="504">
+<img src="images/motion-tuner-video-enhancement-settings.png" alt="Motion Tuner video enhancement settings" width="300">
 
 ## Advanced tab
 
@@ -63,4 +63,4 @@ The **Advanced** tab exposes detailed detection and tracking parameters. Use **S
 
 **Playback Speed** changes preview speed only; it does not affect extraction.
 
-<img src="images/motion-tuner-advanced-detection-settings.png" alt="Motion Tuner Advanced detection and tracking settings" width="504">
+<img src="images/motion-tuner-advanced-detection-settings.png" alt="Motion Tuner Advanced detection and tracking settings" width="300">
