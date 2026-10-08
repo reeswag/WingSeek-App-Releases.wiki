@@ -27,15 +27,13 @@ WingSeek is an application for detecting and reviewing motion in videos. Its wor
 
 ### Review, label and export
 
-Follow these guides in order:
-
-1. [[Review UI overview|Reviewing-Detections]] — Open the interface and understand its layout.
-2. [[Review workflow|Review-Workflow]] — Set start times, inspect skipped periods and review detections.
-3. [[Event labelling and saving|Event-Labelling-and-Saving]] — Edit event labels and save annotations.
-4. [[Exporting results|Exporting-Results]] — Export video clips, crops and CSV data.
-5. [[Review UI keyboard shortcuts|Review-Keyboard-Shortcuts]] — Shortcut reference.
-6. [[Finding similar events|Finding-Similar-Events]] — Use similarity search to assist review.
-7. [[Review-stage zones|Review-Stage-Zones]] — Spatial filtering and tracking classifications.
+- [[Review UI overview|Reviewing-Detections]] — Open the interface and understand its layout.
+- [[Review workflow|Review-Workflow]] — Set start times, inspect skipped periods and review detections.
+- [[Event labelling and saving|Event-Labelling-and-Saving]] — Edit event labels and save annotations.
+- [[Exporting results|Exporting-Results]] — Export video clips, crops and CSV data.
+- [[Review UI keyboard shortcuts|Review-Keyboard-Shortcuts]] — Shortcut reference.
+- [[Finding similar events|Finding-Similar-Events]] — Use similarity search to assist review.
+- [[Review-stage zones|Review-Stage-Zones]] — Spatial filtering and tracking classifications.
 
 ### Contribute data
 
