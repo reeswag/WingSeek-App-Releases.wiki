@@ -20,7 +20,7 @@ The pipeline first detects motion within videos and tracks moving objects to pro
 
 Events are then classified based on their similarity to the bat class in the training data. Each tracked event receives a score from **0 to 1**, where 0 represents low similarity and 1 represents high similarity.
 
-Processing is time- and compute-intensive. It is generally advisable to analyse multiple videos in a batch and review the outputs afterwards.
+Depending on hardware used processing may be time and compute intensive. It is generally advisable to analyse multiple videos in a batch and review the outputs afterwards.
 
 ---
 
