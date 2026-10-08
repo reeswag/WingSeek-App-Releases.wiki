@@ -2,6 +2,8 @@
 
 Use the Motion Tuner to preview detections and adjust motion settings before extraction.
 
+<img src="images/motion-tuner-basic-settings-and-video-preview.png" alt="Motion Tuner Basic settings alongside the video preview" width="1100">
+
 ## Sensitivity profiles
 
 Select a starting profile from the **Basic** tab:
@@ -23,8 +25,6 @@ Select a starting profile from the **Basic** tab:
 - **Playback Speed:** Changes preview speed only; it does not affect extraction.
 
 Watch the preview to check that bats are detected and tracked consistently. The Basic controls allow quick adjustments to sensitivity, object size, noise reduction and tracking.
-
-<img src="images/motion-tuner-basic-settings-and-video-preview.png" alt="Motion Tuner Basic settings alongside the video preview" width="1100">
 
 ## Key bindings
 
