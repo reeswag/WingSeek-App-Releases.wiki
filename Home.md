@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="images/wingseek-logo.png" alt="WingSeek bat logo" width="104">
-</p>
-
 # WingSeek — User guide
 
 WingSeek is an application for detecting and reviewing motion in videos. Its workflow consists of **motion detection**, **AI classification of tracked events**, and **review and validation in the Review UI**.
