@@ -17,3 +17,9 @@ The default settings will be applied. You can also use **Save App Config** to sa
 If UI elements are too small or large, or you prefer a darker interface, adjust the settings in the **Preferences** tab.
 
 <img src="images/wingseek-appearance-preferences.png" alt="WingSeek Preferences tab with appearance options" width="720">
+
+---
+
+**Previous:** [[← Installation|Installation]]
+
+**Next:** [[Basic workflow →|Basic-Workflow]]
