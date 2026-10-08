@@ -29,3 +29,9 @@ Double-click the WingSeek executable, or navigate to the extracted directory in 
 ```bash
 ./WingSeek
 ```
+
+---
+
+**Previous:** [[← Home|Home]]
+
+**Next:** [[Initial setup →|Initial-Setup]]
