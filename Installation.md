@@ -1,37 +1,35 @@
 # Installation
 
-Download the appropriate build from the [WingSeek releases page](https://github.com/reeswag/WingSeek-App-Releases/releases).
+Download the full V1.0 release for your operating system from [WingSeek releases](https://github.com/reeswag/WingSeek-App-Releases/releases). **Upgrading from a beta requires the full release.** Keep your existing recordings, analysis folders and saved configurations until you have verified the new installation.
+
+Extract the complete folder to a writable location. Keep `version.json`, `configs` and the supplied helper applications together. WingSeek uses these files to identify the installed version, detect motion and run predictions.
 
 ## Windows
 
-Download and extract the ZIP file from the release page.
+1. Choose the **CPU** edition for general use or the **CUDA** edition for a compatible NVIDIA system.
+2. Extract the ZIP using **Extract All**. For a multipart download, put every part in the same folder and use [7-Zip](https://www.7-zip.org/) to extract from the first part.
+3. Open `WingSeek.exe` from the extracted folder. Leave the `internals` folder in place. If Windows blocks the file, check its source and follow your organisation’s software approval process.
 
-If using the GPU build, ensure all part files are downloaded into the same folder, then use [7-Zip](https://www.7-zip.org/) to extract the `.part` files.
+<img src="images/windows-extract-zip-context-menu.png" alt="Windows Extract All command" width="360">
 
-<img src="images/windows-extract-zip-context-menu.png" alt="Windows Extract All context-menu command for the WingSeek ZIP archive" width="400">
-
-<img src="images/windows-7zip-multipart-archive-extraction.png" alt="7-Zip extraction options for the Windows multipart GPU archive" width="400">
-
-Select WingSeek.exe and "Run as Administrator". If a warning appears, click **Yes**, or **More info**, then **Run anyway**.
-
-<img src="images/windows-run-wingseek-as-administrator.png" alt="Windows context menu showing Run as administrator for WingSeek" width="400">
+Once you’ve installed V1.0, you can use [[Windows patches|Updates-and-Diagnostics#windows-patches]] for minor updates without downloading the entire app again.
 
 ## macOS
 
-Use the bundled [Sentinel app](https://github.com/alienator88/Sentinel) to bypass Gatekeeper restrictions on macOS. This is only required on first launch. Drag and drop all three apps ( **WingSeek**, **WingSeek-Extract** and **WingSeek-Predict** ) into **Allow unsigned app to launch**.
-
-<img src="images/macos-sentinel-allow-unsigned-app.png" alt="Sentinel for macOS allowing an unsigned application to launch" width="400">
+Use the Apple Silicon release. Move the complete WingSeek folder to a permanent location before opening **WingSeek.app**. Keep **WingSeek-Extract.app** and **WingSeek-Predict.app** alongside it. If macOS requests approval, check the release source and follow the release instructions for each affected app.
 
 ## Linux
 
-Double-click the WingSeek executable, or navigate to the extracted directory in a terminal and run:
+Choose the CPU or compatible NVIDIA GPU build. Open a terminal in the extracted folder and run
 
 ```bash
 ./WingSeek
 ```
 
+## Check the installation
+
+Open **Preferences → Check Packaged Helpers** to test whether the installed applications can start. See [[Updates and diagnostics|Updates-and-Diagnostics]] if a check fails.
+
 ---
 
-**Previous:** [[← Home|Home]]
-
-**Next:** [[Initial setup →|Getting-Started]]
+**Previous** [[Home|Home]] · **Next** [[Initial setup|Getting-Started]]

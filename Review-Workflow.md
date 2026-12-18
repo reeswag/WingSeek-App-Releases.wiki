@@ -1,64 +1,61 @@
 # Review workflow
 
-Use this workflow when opening a processed video in the Review UI.
+## Set the clock
 
-## Set the video start time
+Missing start times default to `00:00:00`. In that case, the clock shows elapsed time. If the camera started at 21:30, click **Start Time**, choose the **Video ID**, enter `21:30:00` and click **OK**. An event 2 minutes 54 seconds into that recording will then read `21:32:54`.
 
-Where the real-world start time of a video is known, enter it to convert video-relative detection times into clock times. This makes it easier to compare events with acoustic recorders or other cameras.
+<img src="images/start-time.png" alt="Set a start time for one camera or apply the time to all video IDs">
 
-> **First-time prompt:** When opening a video for the first time, you may be asked to set its start time to `00:00:00`. Click **Yes** if the actual start time is unknown.
+Use **Apply to all video IDs** only if the cameras started together. To synchronise cameras from a shared event, choose **All videos**, select one corresponding event per recording and click **Align events**. This adjusts the video start times to give those events the same clock time.
 
-<img src="images/review-video-start-time-confirmation-dialog.png" alt="Review UI prompt to set the video start time" width="364">
+A populated [[CSV start_time|Analysis-Settings#csv]] overrides manual edits at the next launch or events CSV reload. Update that CSV to keep a correction. The table and real-time overlays show whole seconds. WingSeek retains finer timing for sorting and export calculations.
 
-Alternatively, click **Start Time** to enter the actual start time. All event clock times will then be adjusted accordingly.
+## Check skipped periods first
 
-<img src="images/review-export-start-time-and-zones-buttons.png" alt="Review UI buttons for Export, Start Time and Zones" width="322">
+WingSeek prompts once per session if extraction skipped periods in any loaded recording. Choose **Yes** to inspect them across all videos, or **No** to keep the current view. These rows initially carry the **skipped** label and remain available through confidence and frame filtering.
 
-## Review skipped periods
+- **Excessive motion** can follow a lighting change or camera movement. Check the original footage around the gap. The [[Motion Tuner|Motion-Tuner]] setting **Max Objects / Frame** controls the trigger.
+- **Decode errors** mean some source frames could not be read. The warning identifies the video log. Check whether decoding resumed and treat the gap as incomplete coverage. See [[Troubleshooting]].
 
-By default, motion detection skips periods of extreme motion, such as camera movement, dramatic focus changes or sudden changes in lighting. The threshold can be adjusted in **Motion Tuner → Advanced → Max Objects per Frame**.
+Use **New** for an observation you need to record manually. Return to the remaining events by clearing the skipped label filter.
 
-Skipped periods are automatically flagged with the **Skipped** label for manual review. Click **Yes** to open these segments and check that no events of interest were missed.
+## Narrow the table
 
-<img src="images/review-skipped-motion-periods-dialog.png" alt="Prompt to review skipped periods of excessive motion" width="502">
+<img src="images/review-filters.png" alt="Review filters for tracking, label, minimum bat confidence, scoring metric and event length">
 
-Once reviewed, either **Delete** or relabel these events as appropriate.
+| Control | How to use it |
+| --- | --- |
+| Tracking | Restrict the view to a tracking classification, for example **out**. |
+| Label | Tick one or more labels, including **Unlabelled**. The closed menu shows only the first checked label. Clear all checks to include every label. |
+| Confidence | Enter a minimum from 0 to 1. Start at 0 to include low-scoring events. Increase it to prioritise likely bats. |
+| Metric | **top** averages the highest-scoring 20% of frames, using at least three when available. **max** uses the highest score, **mean** the average and **med** the median. |
+| Frames | Set the minimum number of distinct detected frames per event. Gaps and playback buffers do not count. Zero disables this limit. Manual tracks remain visible at any minimum length. |
 
-## Review the remaining detections
+Use [[Review-stage zones|Review-Stage-Zones]] to narrow the list by location or assign tracking values. The filters work together. Lower either numeric threshold to bring hidden events back. Check **Visible Events** and **Duration** above the table to see how much footage remains.
 
-The Events table initially contains all detections from the motion pipeline.
+### Set launch filters
 
-### Filter events and inspect tracks
+For a large survey, enable [[Advanced Mode|Preferences-and-Performance#advanced-mode]] and open **Data Annotation → Event Review UI**. Set **Minimum bat confidence**, **Confidence metric** and **Minimum event length (frames)** before opening Review from either Home or Data Annotation. These saved settings reduce the number of events loaded initially. You can change them again inside Review.
 
-Adjust the confidence filter to show detections above your chosen threshold.
+<img src="images/launch-filters.png" alt="Data Annotation launch settings for the review buffer, confidence and minimum event length" width="900">
 
-<img src="images/review-event-filter-and-confidence-threshold.png" alt="Review UI tracking, label and confidence filtering controls" width="572">
+## Inspect a track
 
-Selecting one or more events displays a visualisation of the associated tracks.
+Click an event row to see its trail on the video. Follow the arrow to check the direction of movement, then step through the frames to identify what moved before assigning a label.
 
-<img src="images/review-selected-event-track-overlays.png" alt="Selected event tracks overlaid on the Review UI video" width="1100">
+<img src="images/review-track.png" alt="A yellow trail curves down and right from the red detection box under the eaves">
 
-### Playback modes
+## Playback and display
 
-Adjust the playback controls to suit the review task.
+<img src="images/review-playback.png" alt="Seek bar, buffer, speed, playback, indexing, time and zone controls" width="1066">
 
-<img src="images/review-playback-and-display-controls.png" alt="Review UI playback and display options" width="1100">
-
-- **Autoplay:** Events play in order. When off, playback stops at the end of each event.
-- **Continuous:** Playback starts at the selected event and continues until paused or another event is selected.
-
-### Display options
-
-- **BBoxes:** Show detection bounding-box overlays.
-- **Real Time:** Show a real-time clock overlay.
-- **Smooth:** Display higher-quality video at a minor performance cost.
-
-### Build an index for variable-frame-rate video
-
-Thermal video is often recorded with a variable frame rate (VFR). To keep detected events aligned with the correct points in the video, click **Build Index**. This only needs to be done once per video. A warning appears automatically on launch if VFR video is detected.
-
-<img src="images/review-build-video-index-control.png" alt="Review UI Build Index button and Indexed checkbox" width="179">
+- **Buffer (s)** adds context before and after the event. With **Autoplay** off, selecting an individual row or trail jumps to its first frame. You can still scrub back into the buffer.
+- **Autoplay** plays visible events in order. Overlapping buffered windows count once per video in **Duration**. Turn it off to stop after each event and count each window separately.
+- **Cont** allows playback and seeking across the full recording. **Prev Event** and **Next Event** move between events. Use the left and right arrow keys for single frames.
+- **BBoxes** shows detection boxes. **BBox Shift** offsets box lookup by frames. Check the [[frame index|Running-Analysis#build-an-index]] first if alignment drifts.
+- **Real time** shows the clock. **Smooth** improves preview quality. **Brightness** and **Contrast** adjust the display only.
+- Double-click the video to enter fullscreen. Double-click again or press **Esc** to restore the layout. Playback and shortcuts continue in fullscreen.
 
 ---
 
-**Previous:** [[← Review UI overview|Reviewing-Detections]] · **Next:** [[Event labelling and saving →|Event-Labelling-and-Saving]]
+**Previous** [[Review overview|Reviewing-Detections]] · **Next** [[Event labelling and saving|Event-Labelling-and-Saving]]

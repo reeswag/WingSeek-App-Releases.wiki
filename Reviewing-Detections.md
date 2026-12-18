@@ -1,42 +1,29 @@
-# Review UI overview
+# Open Review
 
-Once processing has completed successfully, the progress bar will read **Completed**.
+When the run finishes, check the **Completed** status and the Output Log. Motion detection alone is enough to inspect tracks. AI prediction adds confidence scores.
 
-## Open the Review UI
+<img src="images/complete.png" alt="Completed motion extraction with both progress bars at 100%" width="925">
 
-<img src="images/completed-analysis-progress-indicators.png" alt="Analysis progress bars showing completed processing" width="993">
+## Choose videos
 
-Click **Refresh** in the available videos list to display newly processed videos.
+1. Check that Home points to the original recordings and the analysis output directory.
+2. Click **Refresh** under **Available videos**. Select one or more recordings.
+3. Click **Review selected** or **Open review**. Both respect the selection. The Output Log reports startup progress for large sessions.
 
-<img src="images/available-processed-videos-review-selection.png" alt="Processed videos list and Review UI selection button" width="993">
+<img src="images/available.png" alt="A recording highlighted above Refresh, Open motion grid, Build index and Review selected" width="925">
 
-Select one or more videos, then click **Review UI** to open the review interface.
+Without a selection, **Open review** uses the configured analysis folder. A recording marked **manual review only** can be inspected and annotated without automatic detections. **Open motion grid** requires an HTML grid generated during prediction.
 
-## Interface layout
+## Find your way around
 
-<img src="images/review-ui-annotated-interface-overview.png" alt="Annotated overview of the WingSeek Review UI interface" width="1100">
+<img src="images/review-window.png" alt="A selected event in the table on the left and its highlighted trail in the video on the right" width="1200">
 
-The Review UI is divided into two main areas:
+- **Left panel** — Filter events at the top, click a row to inspect its track and use the controls below the table to check rows for export, choose a video or find similar events.
+- **Right panel** — Watch the source video. The controls below it adjust playback, display, start time and zones. The last row contains labelling, saving and export actions.
+- **Divider** — Drag to widen the table, or double-click the divider to hide and restore the panel. Double-click the video for fullscreen. Use the bottom-right scale buttons if controls are hard to read.
 
-- **Left:** The Events table, event filters and video selection tab.
-- **Right:** Video playback and display settings.
-- **Bottom controls:** Tools for labelling events, saving annotations and exporting clips from checked events.
-
-The advanced event filters also support [[finding similar events|Finding-Similar-Events]] based on visual appearance and motion. The **Zones** button provides region-based filtering and tracking classification; see [[Review-stage zones|Review-Stage-Zones]].
-
-## Continue through the guide
-
-Follow these pages in order:
-
-1. [[Review workflow|Review-Workflow]] — Set the video start time, check skipped periods and inspect detections.
-2. [[Event labelling and saving|Event-Labelling-and-Saving]] — Label, add, delete and save events.
-3. [[Exporting results|Exporting-Results]] — Export clips, crops and CSV data.
-4. [[Review UI keyboard shortcuts|Review-Keyboard-Shortcuts]] — Speed up review with keyboard controls.
-5. [[Finding similar events|Finding-Similar-Events]] — Locate visually similar detections.
-6. [[Review-stage zones|Review-Stage-Zones]] — Filter detections spatially and update tracking classifications.
+The table shows video IDs when multiple videos are visible, tracking when a non-deleted event has a tracking value, and similarity during a search. Click a column heading to sort. Labelling preserves the sort order.
 
 ---
 
-**Previous:** [[← Motion tuner|Motion-Tuner]]
-
-**Next:** [[Review workflow →|Review-Workflow]]
+**Previous** [[Motion Tuner|Motion-Tuner]] · **Next** [[Review workflow|Review-Workflow]]

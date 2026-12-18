@@ -1,21 +1,26 @@
 # Finding similar events
 
-<img src="images/review-find-similar-events-controls.png" alt="Review UI similarity threshold and Find similar controls" width="571">
+Use a reference event to find repeated movement in the same video. For example, inspect several detections of the same branch moving in the wind before labelling them together.
 
-Similarity search helps locate events with similar visual appearance and motion patterns within the same video. This can speed up reviewing repeated detections, such as moving vegetation.
+## Prepare the predictions
 
-## Find and review matches
+In [[Advanced Mode|Preferences-and-Performance#advanced-mode]], open **Prediction** and check **Enable similar-event search** before running prediction. Keep `<video_id>_motion_embeddings.npz` with the analysis results. This file stores the information used to compare events.
 
-1. Select an event to use as the reference.
-2. Set the **Similarity** threshold (the default is `0.80`).
-3. Click **Find similar** to filter the Events table to matching events.
-4. Review the matches before labelling or deleting them.
-5. Click **Clear similar** to remove the similarity filter. Other active filters still apply.
+## Search and inspect
 
-Higher thresholds return closer matches; lower thresholds include a broader range. The similarity column shows an event's similarity to the reference, **not** a bat-confidence score.
+<img src="images/similarity-tools.png" alt="Similarity threshold beside Find similar and Clear similar">
 
-> **Requirement:** Prediction must have been run with **Enable similar-event search** enabled. Similarity search does not automatically change labels.
+1. Select a detected event with predictions. A skipped period may have no information to compare.
+2. Set the **Similarity** threshold and click **Find similar**. Raise the threshold for closer matches or lower it to include more events.
+3. Inspect the selected rows before applying a bulk label or deleting anything. The search keeps the current table order and other active filters.
+4. Click **Clear similar** to restore the previous view. The similarity column disappears.
+
+<img src="images/similarity-results.png" alt="Review table showing similarity and bat confidence for a reference event and a match">
+
+**Similarity** measures how closely an event resembles the reference event. A close match can still have low bat confidence. Review the footage before giving both events the same label.
+
+If WingSeek reports a missing signature, select an automatically detected event or rerun prediction with search enabled and reopen Review.
 
 ---
 
-**Previous:** [[← Review UI keyboard shortcuts|Review-Keyboard-Shortcuts]] · **Next:** [[Review-stage zones →|Review-Stage-Zones]]
+**Previous** [[Keyboard shortcuts|Review-Keyboard-Shortcuts]] · **Next** [[Review-stage zones|Review-Stage-Zones]]

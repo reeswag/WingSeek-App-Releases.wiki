@@ -1,32 +1,31 @@
 # Running analysis
 
-## Start processing
+## Start a run
 
-Once the input and output directories are set, click the analysis button to begin.
+1. Check the input list, output directory and enabled stages on **Home**. The analysis uses the configured inputs. Selecting rows in **Available videos** is for Review and indexing. Use Single video or a shorter CSV to limit an analysis.
+2. Choose a motion profile. Enable **Mask tuner** to define regions and **Motion tuner** to check detections. Turn both off for an unattended run with your chosen settings.
+3. Click **Run analysis**. If both tuners are enabled, confirm masks for all recordings first, then confirm motion settings. Cancelling tuning stops the batch before processing starts.
 
-<img src="images/run-pipeline-button.png" alt="Run Pipeline button" width="119">
+## Read the progress display
 
-## Monitor progress
+<img src="images/progress.png" alt="Motion detection showing processed frames, estimated time, FPS, tracks and the Output Log" width="925">
 
-Videos are processed in sequence. Two progress bars are provided:
+Each active recording has a progress bar. Motion detection reports frames, processing speed in frames per second (FPS) and tracks. Prediction reports progress through the crops. The ETA appears once there is enough timing information. A track is a candidate event, so the count can include background movement.
 
-- **Current video (top):** Shows the number of detected events (**Tracks**) and estimated time remaining (**ETA**).
-- **Overall batch (bottom):** Shows the estimated time remaining for the entire batch.
+The overall bar counts finished videos. With [[multiple workers|Preferences-and-Performance#batch-processing]], videos can be at different stages. Each video goes through motion detection before prediction when both stages are enabled. Finished rows disappear as workers take the next recording.
 
-The **Output Log** provides more detailed information from the backend analysis and can help diagnose processing errors.
+Check **Output Log** for failed filenames and stage messages before starting Review. Use **Cancel** to stop a run and wait for the current operation to finish before restarting.
 
-<img src="images/analysis-processing-progress-and-output-log.png" alt="Analysis progress indicators and processing output log" width="1002">
+## Build an index
 
-## Tune settings before processing
+A frame index helps Review seek accurately, particularly for variable-frame-rate recordings. Choose one of these routes.
 
-By default, both **Mask Tuner** and **Motion Tuner** are enabled.
+- **Before or after analysis** — Select recordings in **Available videos** and click **Build index**. With no selection, Home indexes all listed videos. Home uses **Max workers** and logs failures while continuing with other files.
+- **During setup** — Enable **Build indexes** to run indexing after the chosen stages.
+- **In Review** — Accept the combined prompt for missing indexes when frame rates vary or cannot be determined. You can also use **Build Index** in the playback controls.
 
-<img src="images/pipeline-mask-and-motion-tuner-options.png" alt="Mask Tuner and Motion Tuner pipeline toggles" width="692">
-
-These options allow motion detection to be adjusted for each video **before** processing begins. See [[Mask tuner|Mask-Tuner]] and [[Motion tuner|Motion-Tuner]] for details.
+WingSeek writes a file ending in `.wingseek_frame_index.json` beside each source video. Leave it there. Valid indexes are reused and stale ones can be rebuilt. In Review, stopping a batch index build lets the current video finish.
 
 ---
 
-**Previous:** [[← Analysis settings|Analysis-Settings]]
-
-**Next:** [[Mask tuner →|Mask-Tuner]]
+**Previous** [[Analysis settings|Analysis-Settings]] · **Next** [[Mask Tuner|Mask-Tuner]]

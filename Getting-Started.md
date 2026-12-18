@@ -1,25 +1,25 @@
-# Initial setup and appearance
+# Initial setup
 
-## Load the default configuration
+On first launch, read the disclaimer and select **Accept and Continue** if you agree. The **Help Improve WingSeek** window offers optional links to [[submit clips|Submitting-Data]] and support the project. Close it to continue.
 
-On first launch, click **Load App Config** to apply the default settings.
+WingSeek loads `configs/wingseek_app_config.json` automatically on first launch. **Home** starts in **Single video** mode. Later sessions can restore your previous choices.
 
-<img src="images/wingseek-initial-analysis-settings.png" alt="WingSeek analysis settings before loading the application configuration" width="692">
+<img src="images/home-source.png" alt="Single video drop area, Video file field and output directory on Home" width="960">
 
-Navigate to the `configs` folder and select `wingseek_app_config.json`.
+1. Drop one video onto the drop area or **Video file** field. Alternatively, click **Browse** or paste the path.
+2. Check **Output directory**. Use a writable location with room for the detections.
+3. Leave the supplied prediction model and annotation dictionary selected for your first run.
 
-<img src="images/windows-select-wingseek-app-config-json.png" alt="Select wingseek_app_config.json in the Windows file picker" width="754">
+## Save a setup for reuse
 
-The default settings will be applied. You can also use **Save App Config** to save application settings back to this file.
+<img src="images/app-config.png" alt="Config JSON path set to a separate survey configuration" width="925">
 
-## Appearance preferences
+**Save config** writes to the path shown in **Config JSON**. To preserve the supplied defaults, enter a new filename or clear the field to open a file picker. **Load config** reads the displayed path. Clear the field first to browse for a different setup. Check the input and output paths before starting another survey.
 
-If UI elements are too small or large, or you prefer a darker interface, adjust the settings in the **Preferences** tab.
+This configuration stores application settings. Save event labels separately in [[Review|Event-Labelling-and-Saving]].
 
-<img src="images/wingseek-appearance-preferences.png" alt="WingSeek Preferences tab with appearance options" width="720">
+For larger text, a different theme or access to additional tabs, open [[Preferences|Preferences-and-Performance]].
 
 ---
 
-**Previous:** [[← Installation|Installation]]
-
-**Next:** [[Basic workflow →|Basic-Workflow]]
+**Previous** [[Installation|Installation]] · **Next** [[Preferences and performance|Preferences-and-Performance]]

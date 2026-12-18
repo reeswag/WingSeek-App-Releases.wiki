@@ -2,7 +2,7 @@
   <img src="images/wingseek-logo.png" alt="WingSeek bat logo" width="60">
 </p>
 
-### WingSeek user guide
+### WingSeek V1.0
 
 [[Home]]
 
@@ -10,18 +10,20 @@
 
 - [[Installation|Installation]]
 - [[Initial setup|Getting-Started]]
+- [[Preferences and performance|Preferences-and-Performance]]
 - [[Basic workflow|Basic-Workflow]]
 
-**Analyse videos**
+**Prepare and analyse**
 
+- [[Video Editor|Video-Editor]]
 - [[Analysis settings|Analysis-Settings]]
 - [[Running analysis|Running-Analysis]]
-- [[Mask tuner|Mask-Tuner]]
-- [[Motion tuner|Motion-Tuner]]
+- [[Mask Tuner|Mask-Tuner]]
+- [[Motion Tuner|Motion-Tuner]]
 
 **Review, label and export**
 
-- [[Review UI overview|Reviewing-Detections]]
+- [[Review overview|Reviewing-Detections]]
 - [[Review workflow|Review-Workflow]]
 - [[Event labelling and saving|Event-Labelling-and-Saving]]
 - [[Exporting results|Exporting-Results]]
@@ -29,6 +31,15 @@
 - [[Finding similar events|Finding-Similar-Events]]
 - [[Review-stage zones|Review-Stage-Zones]]
 
-**Contribute data**
+**Model fine-tuning (advanced)**
 
-- [[Submitting Data|Submitting-Data]]
+- [[Fine-tune the bat classifier|Model-Fine-Tuning]]
+
+**Maintenance**
+
+- [[Updates and diagnostics|Updates-and-Diagnostics]]
+- [[Troubleshooting|Troubleshooting]]
+
+**Contribute**
+
+- [[Submitting data|Submitting-Data]]

@@ -1,29 +1,37 @@
 # Event labelling and saving
 
-## Apply labels
+## Choose the target
 
-<img src="images/review-event-label-selection-controls.png" alt="Review UI event label dropdown and Label button" width="271">
+Pause playback and turn **Autoplay** off when you need to control exactly which tracks receive a label.
 
-Select an event, choose a label from the dropdown and click **Label**. Available labels come from the selected [[annotation dictionary|Analysis-Settings#annotation-dictionary]], but you can also type a custom label into the field.
+| To label | Select |
+| --- | --- |
+| One track | Click its trail or individual event row. Even in a buffered group, that track becomes the sole target for **Label**, number shortcuts and **Backspace**. |
+| A whole group | Click the collapsed group header. Playback starts at the buffered beginning. |
+| Several events | Select the rows together in the table. Check the highlighted rows before applying a label. |
 
-For bulk labelling, turn **Autoplay** off, select multiple events and apply a label.
+During Autoplay, labelling can affect tracks visible in the current frame. Export checkboxes are independent of the labelling selection.
 
-During Autoplay, labelling can apply to the tracks visible in the current frame.
+## Apply a label and add notes
 
-## Remove or add events
+<img src="images/review-labels.png" alt="Editable label field and event editing, saving and export controls" width="1065">
 
-<img src="images/review-event-edit-and-annotation-save-controls.png" alt="Review UI Delete, Recycle Bin, New, Undo, Save and Load controls" width="750">
+Choose a label from the [[annotation dictionary|Analysis-Settings#annotation-dictionary]] or type a custom label. Click **Label**. The [[number shortcuts|Review-Keyboard-Shortcuts]] assign common classes directly. To clear a label, focus the event table and press **Backspace**.
 
-- **Delete:** Move selected events to the Recycle Bin, hiding them from the main table. They can be restored later.
-- **New:** Add an event at the current playback frame to record activity observed manually.
-- **Undo:** Reverse the previous annotation change.
+Double-click the **notes** cell to add context, such as a possible exit point or an uncertain identification. Press Enter to finish editing. If a row disappears after labelling, check the **Label** filter.
 
-## Save annotations
+## Correct the event list
 
-Click **Save** regularly to retain labels, notes and event-time changes. Per-video annotations are saved as `review_events_<video_id>.csv` files in the analysis folders.
+- **New** adds a manual event at the current playback frame. Use it for activity you spotted between automatic detections. The minimum frame filter keeps manual events.
+- **Delete** moves the selection to the **Recycle Bin**. Open the bin to restore an event.
+- **Undo** reverses the previous supported edit.
 
-**Save As** also lets you save the current annotation table to a chosen CSV location. Saving includes all events, including those hidden by active filters.
+## Save and resume
+
+Click **Save** regularly. In a standard analysis, each video has a `review_events_<video_id>.csv` in its analysis folder. **Save As** lets you choose a CSV destination. Saving retains annotations hidden by filters. Saving selected videos back to a shared Review CSV preserves other videos already in that file.
+
+To resume, reopen the same analysis or click **Load** and choose the saved CSV. Keep the original videos available. For clips and a portable copy of event data, use [[Export|Exporting-Results]].
 
 ---
 
-**Previous:** [[← Review workflow|Review-Workflow]] · **Next:** [[Exporting results →|Exporting-Results]]
+**Previous** [[Review workflow|Review-Workflow]] · **Next** [[Exporting results|Exporting-Results]]

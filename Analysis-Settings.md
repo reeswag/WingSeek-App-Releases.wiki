@@ -1,71 +1,58 @@
 # Analysis settings
 
-<img src="images/analysis-settings-overview.png" alt="WingSeek analysis settings overview" width="993">
+Select **Motion detection**, **AI prediction** or both on Home. WingSeek hides settings for disabled stages. Changing the video source updates **Available videos** and keeps the values entered in the other modes.
 
-## Input modes
+## Single video
 
-### Directory mode
+Drop one video onto Home, click **Browse**, or paste its path. A path copied with surrounding double quotes is accepted. WingSeek reads the file in place. Keep it available for Review and export.
 
-Analyse all videos in a folder in sequence. By default, this is the `input` folder.
+## Directory
 
-Make sure each video has a unique filename and avoid spaces in filenames:
+Choose **Input directory** to scan a folder. Give recordings distinct names, such as `2026-06-16_Camera01.mp4`. If cameras reuse filenames, assign each recording a unique output ID in CSV mode instead.
 
-- **Recommended:** `Date_CameraNo.mp4`
-- **Avoid:** `video 1.mp4`
+## CSV
 
-### CSV mode
+Choose **Input CSV** and set **Base video directory** to the folder from which relative paths start.
 
-The default `input` folder contains `input.csv`, which can specify a custom list of video files. Provide:
+<img src="images/csv-input.png" alt="CSV mode showing the input list and base video directory" width="925">
 
-- **`input`:** The absolute path to a source video.
-- **`output`:** The desired unique video identifier (`UniqueVideo`).
+For example, save the following as `batch.csv`. Use one row per recording.
 
-CSV mode is useful when batch-analysing videos across multiple drives or folders nested under different parent directories.
+```csv
+input,output,start_time
+north/part01.mp4,Camera01,21:30:00
+north/part02.mp4,Camera02,21:30:03.500
+south/part03.mp4,Camera03,
+```
 
-### Single video mode
+- **input** is an absolute path or a path relative to the base video directory.
+- **output** is a unique video ID used to name the results folder. Keep this ID stable when reopening results.
+- **start_time** is optional. Use `HH:MM`, `HH:MM:SS` or `HH:MM:SS.mmm`. A value overrides saved or imported Review times for that recording each time you launch or reload the events CSV. Leave it blank to use the saved time or the midnight default.
 
-Analyse a single video. Select **Browse** to choose the file, or paste its absolute path directly into the input field. Both motion detection and AI analysis will be applied only to that file.
+The alternative headers `input_path,video_id,start_time` also work. Check the CSV in a text editor if a spreadsheet removes leading zeros or fractional seconds.
 
 ## Outputs
 
-The processing pipeline generates an output folder containing detection data. By default, this is the `output` folder next to the application.
+Choose a fast, writable **Output directory** with enough free space. The default is `./output`. Keep the per-video folders together with the batch settings if you move the results. Back up the source recordings separately.
 
-<img src="images/analysis-output-directory-field.png" alt="Analysis output directory field" width="987">
+<img src="images/analysis-options.png" alt="Prediction model, dictionary, motion profile, tuner and output options on Home" width="925">
 
-Make sure the output directory:
-
-- Has sufficient free space.
-- Is located on a sufficiently fast drive so file writing does not slow down processing.
-- Is preferably **not** formatted as exFAT. Recommended file systems are:
-  - **macOS:** APFS
-  - **Windows:** NTFS
-  - **Linux:** ext4
-
-### Archive outputs
-
-**Archive Outputs** is enabled by default on the main interface.
-
-<img src="images/archive-outputs-toggle.png" alt="Archive Outputs toggle" width="136">
-
-This setting compresses detection outputs into a `.tar` archive to make processing and copying detections to backup drives faster.
+- **Archive outputs** writes motion crops directly into a per-video `.tar` file. This reduces the number of separate files. Prediction-only runs can archive existing crop folders after prediction.
+- **Build indexes** creates frame indexes after analysis for accurate seeking. The source folder must be writable. You can also [[index videos separately|Running-Analysis#build-an-index]].
 
 ## Model
 
-The default bat classifier model is located in the `configs` directory and is loaded automatically.
-
-<img src="images/classifier-model-and-annotation-dictionary-paths.png" alt="Classifier model path and annotation dictionary selectors" width="969">
+The supplied `configs/bat_detection_model.keras` scores bat, bird, human and other. Use **Prediction model → Browse** to choose a compatible trained model.
 
 ## Annotation dictionary
 
-The annotation dictionary determines the default labels available in the Review UI. The following options are supplied in the `configs` folder:
+The dictionary controls the labels offered in Review. Switching dictionaries does not retrain the classifier. The supplied files in `configs` include
 
-- **`annotation_dict.json`:** Classes the model has been trained to detect: **Bat**, **Bird**, **Human** and **Other**.
-- **`BERS_annotation_dict.json`:** Bat emergence/re-entry survey labels: **in**, **out**, **unclear** and **other**.
-- **`uk_bats.json`:** Bat species potentially relevant to UK-based survey work.
+- `annotation_dict.json` for bat, bird, human and other.
+- `BERS_annotation_dict.json` for in, out, unclear and other.
+- `uk_bats.json` for UK bat species.
 
-### Create a custom dictionary
-
-You can create custom `.json` lists by copying and editing one of the existing files. Each entry is a pair mapping a full label to a shorter acronym. For example:
+To create your own, copy a dictionary, edit the label and abbreviation pairs, then select the new file under **Annotation dictionary**.
 
 ```json
 {
@@ -76,12 +63,10 @@ You can create custom `.json` lists by copying and editing one of the existing f
 
 ## Motion profiles
 
-<img src="images/custom-motion-profile-selector.png" alt="Custom motion profile selector" width="970">
+**High sensitivity** is the default on Home. Choose Medium sensitivity, Low sensitivity or Thermal to change the starting settings for the whole batch. **Browse** loads a single profile JSON exported by [[Motion Tuner|Motion-Tuner]]. Selecting a dropdown entry clears the file override.
 
-Motion settings can be supplied directly via a `.json` file. **These settings apply to every video in the analysis batch.** Profiles can be exported from the [[Motion Tuner|Motion-Tuner]], which is enabled by default.
+To repeat previously tuned settings, point to the same output directory, enable **Use previous settings** and choose **Current settings**. This avoids overriding saved motion parameters with a named profile. Check the camera view before reusing saved regions, masks or zones.
 
 ---
 
-**Previous:** [[← Basic workflow|Basic-Workflow]]
-
-**Next:** [[Running analysis →|Running-Analysis]]
+**Previous** [[Video Editor|Video-Editor]] · **Next** [[Running analysis|Running-Analysis]]

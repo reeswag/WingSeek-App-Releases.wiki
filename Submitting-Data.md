@@ -4,17 +4,17 @@ WingSeek is free to use. To support the project, please consider submitting clip
 
 ## Open the submission form
 
-The upload link is available in the WingSeek app. You can also open the **[Bat Clip Submission form](https://forms.office.com/e/ADkkb3jiit)** directly.
+Use the form link in **Help Improve WingSeek** when WingSeek opens, or click **submitting clips** after a successful [[export|Exporting-Results]]. The separate **Support WingSeek** link is for optional contributions. You can also open the **[Bat Clip Submission form](https://forms.office.com/e/ADkkb3jiit)** directly.
 
 <img src="images/bat-clip-submission-form.png" alt="Bat Clip Submission form showing the email address, survey date and species or species group fields" width="600">
 
 ## Provide clip metadata
 
-Please provide the relevant metadata for each clip:
+Check that the selected clips and metadata are suitable for sharing before completing the form.
 
-- **Individual clips:** Complete the form with the details for each clip.
-- **Multiple clips:** Include a CSV file containing the relevant metadata for each clip.
-- **False positive detections:** Select **Other** under species or species group and describe what triggered the event.
+- **Individual clips** — Complete the form with the details for each clip.
+- **Multiple clips** — Include a CSV file containing the relevant metadata for each clip.
+- **False positive detections** — Select **Other** under species or species group and describe what triggered the event.
 
 ## Receive your secure upload link
 
@@ -28,6 +28,4 @@ Your email address will be used **only to send your submission ID and secure upl
 
 ---
 
-**Previous:** [[← Review-stage zones|Review-Stage-Zones]]
-
-**Back to:** [[Home|Home]]
+**Previous** [[Troubleshooting|Troubleshooting]] · **Return to** [[Home]]

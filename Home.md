@@ -1,44 +1,29 @@
-# WingSeek — User guide
+# WingSeek V1.0 user guide
 
-WingSeek is an application for detecting and reviewing motion in videos. Its workflow consists of **motion detection**, **AI classification of tracked events**, and **review and validation in the Review UI**.
+WingSeek finds moving objects in survey footage and scores each tracked event for bat activity. Use Review to inspect the original footage, correct labels and export evidence.
 
-## Start here
+## Your first video
 
-1. [[Install WingSeek|Installation]] on Windows, macOS or Linux.
-2. [[Load the default application settings|Getting-Started]].
-3. [[Understand the basic workflow|Basic-Workflow]].
-4. [[Configure inputs and outputs|Analysis-Settings]] and [[run the analysis|Running-Analysis]].
-5. [[Open the Review UI|Reviewing-Detections]] to review, label and export detections.
+1. [[Install WingSeek|Installation]] and [[check the first-launch settings|Getting-Started]].
+2. On **Home**, drop a recording into **Single video** and choose an output directory.
+3. Leave **Motion detection** and **AI prediction** on. Click **Run analysis** and confirm the settings in each enabled tuner.
+4. When processing finishes, select the recording and click **Review selected**. [[Inspect the tracks|Review-Workflow]] before assigning labels.
+
+<img src="images/home-analysis.png" alt="Home with a single video selected for motion detection and AI prediction" width="960">
 
 ## Guide contents
 
-### Get started
+- **Set up WingSeek** — [[Installation]] · [[Initial setup|Getting-Started]] · [[Preferences and performance|Preferences-and-Performance]]
+- **Prepare recordings** — [[Basic workflow|Basic-Workflow]] · [[Video Editor|Video-Editor]]
+- **Analyse videos** — [[Analysis settings|Analysis-Settings]] · [[Running analysis|Running-Analysis]] · [[Mask Tuner|Mask-Tuner]] · [[Motion Tuner|Motion-Tuner]]
+- **Check detections** — [[Review overview|Reviewing-Detections]] · [[Review workflow|Review-Workflow]] · [[Similar events|Finding-Similar-Events]] · [[Review-stage zones|Review-Stage-Zones]]
+- **Record findings** — [[Event labelling and saving|Event-Labelling-and-Saving]] · [[Exporting results|Exporting-Results]] · [[Keyboard shortcuts|Review-Keyboard-Shortcuts]]
+- **Model fine-tuning (advanced)** — [[Prepare labelled crops, train and compare models|Model-Fine-Tuning]]
+- **Maintain WingSeek** — [[Updates and diagnostics|Updates-and-Diagnostics]] · [[Troubleshooting]]
+- **Contribute clips** — [[Submitting data|Submitting-Data]]
 
-- [[Installation|Installation]] — Installation and first launch on Windows, macOS and Linux.
-- [[Initial setup|Getting-Started]] — Load the default configuration and change appearance preferences.
-- [[Basic workflow|Basic-Workflow]] — The three stages of detecting, classifying and reviewing.
+[Download WingSeek releases](https://github.com/reeswag/WingSeek-App-Releases/releases)
 
-### Analyse videos
+---
 
-- [[Analysis settings|Analysis-Settings]] — Inputs, outputs, models, annotation dictionaries and motion profiles.
-- [[Running analysis|Running-Analysis]] — Run a batch, monitor progress and use the output log.
-- [[Mask tuner|Mask-Tuner]] — Regions of interest, masks, watch zones and heatmaps.
-- [[Motion tuner|Motion-Tuner]] — Sensitivity, tracking, playback, thermal settings and profiles.
-
-### Review, label and export
-
-- [[Review UI overview|Reviewing-Detections]] — Open the interface and understand its layout.
-- [[Review workflow|Review-Workflow]] — Set start times, inspect skipped periods and review detections.
-- [[Event labelling and saving|Event-Labelling-and-Saving]] — Edit event labels and save annotations.
-- [[Exporting results|Exporting-Results]] — Export video clips, crops and CSV data.
-- [[Review UI keyboard shortcuts|Review-Keyboard-Shortcuts]] — Shortcut reference.
-- [[Finding similar events|Finding-Similar-Events]] — Use similarity search to assist review.
-- [[Review-stage zones|Review-Stage-Zones]] — Spatial filtering and tracking classifications.
-
-### Contribute data
-
-- [[Submitting Data|Submitting-Data]] — Help improve the detection model by submitting clips and metadata securely.
-
-## Downloads
-
-[WingSeek releases](https://github.com/reeswag/WingSeek-App-Releases/releases)
+**Next** [[Installation|Installation]]
