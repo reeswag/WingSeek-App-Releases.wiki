@@ -16,7 +16,23 @@ Once you’ve installed V1.0, you can use [[Windows patches|Updates-and-Diagnost
 
 ## macOS
 
-Use the Apple Silicon release. Move the complete WingSeek folder to a permanent location before opening WingSeek.app. Keep WingSeek-Extract.app and WingSeek-Predict.app alongside it. If macOS requests approval, check the release source and follow the release instructions for each affected app.
+Download the Apple Silicon release from [WingSeek releases](https://github.com/reeswag/WingSeek-App-Releases/releases). Move the complete WingSeek folder to a permanent location and keep all three WingSeek apps together.
+
+### First launch with Sentinel
+
+[Sentinel](https://github.com/alienator88/Sentinel) is bundled with the macOS release. Before opening WingSeek for the first time, drag all three WingSeek apps into Sentinel.
+
+1. Open the bundled Sentinel app and leave Gatekeeper enabled.
+2. Drag each of the following apps into the left-hand box labelled “Allow unsigned app to launch”.
+    - `WingSeek.app`
+    - `WingSeek-Extract.app`
+    - `WingSeek-Predict.app`
+3. Once you’ve added all three apps, open `WingSeek.app`.
+4. Go to Preferences → Check Packaged Helpers to confirm that both helpers can start.
+
+<img src="images/macos-sentinel-allow-unsigned-app.png" alt="Sentinel with the Allow unsigned app to launch box on the left and Gatekeeper enabled" width="440">
+
+Only approve apps from a release you trust. If macOS reports malware or a damaged app, stop and check [Apple’s guidance](https://support.apple.com/en-us/102445).
 
 ## Linux
 
