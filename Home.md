@@ -5,9 +5,9 @@ WingSeek finds moving objects in survey footage and scores each tracked event fo
 ## Your first video
 
 1. [[Install WingSeek|Installation]] and [[check the first-launch settings|Getting-Started]].
-2. On **Home**, drop a recording into **Single video** and choose an output directory.
-3. Leave **Motion detection** and **AI prediction** on. Click **Run analysis** and confirm the settings in each enabled tuner.
-4. When processing finishes, select the recording and click **Review selected**. [[Inspect the tracks|Review-Workflow]] before assigning labels.
+2. On Home, drop a recording into Single video and choose an output directory.
+3. Leave Motion detection and AI prediction on. Click Run analysis and confirm the settings in each enabled tuner.
+4. When processing finishes, select the recording and click Review selected. [[Inspect the tracks|Review-Workflow]] before assigning labels.
 
 <img src="images/home-analysis.png" alt="Home with a single video selected for motion detection and AI prediction" width="960">
 

@@ -2,35 +2,35 @@
 
 ## Choose events
 
-Tick the boxes beside individual events, or highlight several rows and click **Check selected**. **Checked events take priority.** If none are checked, WingSeek uses the selected rows. Click **Clear checked** before switching to a different selection.
+Tick the boxes beside individual events, or highlight several rows and click Check selected. Checked events take priority. If none are checked, WingSeek uses the selected rows. Click Clear checked before switching to a different selection.
 
 <img src="images/review-checks.png" alt="Check selected, Uncheck selected and Clear checked">
 
-Set **Buffer (s)** to include footage either side of the event. Verify the start time before adding a clock overlay. Click **Export**, confirm the event count and click **Set Output Folder…** to choose a destination.
+Set Buffer (s) to include footage either side of the event. Verify the start time before adding a clock overlay. Click Export, confirm the event count and click Set Output Folder… to choose a destination.
 
 <img src="images/export-dialog.png" alt="Export dialog with annotated clips and crops selected">
 
 ## Clips and audio
 
-- **Clips** creates video segments. **Annotate clips** adds detection overlays and **Overlay real time** displays the clock on the video.
-- **Merge clips** joins exported segments. Keep it off if you need separate video files.
-- **Extract audio (.wav)** writes audio where available.
+- Clips creates video segments. Annotate clips adds detection overlays and Overlay real time displays the clock on the video.
+- Merge clips joins exported segments. Keep it off if you need separate video files.
+- Extract audio (.wav) writes audio where available.
 
 ## Crops and track GIFs
 
 Exporting labelled crops can be useful if you plan to [[fine-tune the model|Model-Fine-Tuning]] later. Check the labels before using the crops for training.
 
-Select **Export crops** and click **OK**. Choose the labels to include. Unlabelled events require a separate tick.
+Select Export crops and click OK. Choose the labels to include. Unlabelled events require a separate tick.
 
 <img src="images/crop-dialog.png" alt="Crop export with unlabelled events included, ten-pixel size limit and optional per-frame confidence limits">
 
 - By default WingSeek skips crops with either side below 10 pixels. Reduce or disable this limit to keep smaller objects.
-- **Minimum** and **Maximum** apply to each frame’s bat score, even if the event passed a different Review threshold. Both endpoints are included. With either limit active, crops without a frame score are skipped. Leave both off to avoid filtering by score.
-- Enable **Export sequences into track folders** to organise frames by track and make **Export track GIFs** available. The same confidence limits apply to GIF frames.
+- Minimum and Maximum apply to each frame’s bat score, even if the event passed a different Review threshold. Both endpoints are included. With either limit active, crops without a frame score are skipped. Leave both off to avoid filtering by score.
+- Enable Export sequences into track folders to organise frames by track and make Export track GIFs available. The same confidence limits apply to GIF frames.
 
 ## Check the results
 
-When the export finishes, WingSeek shows how many files it exported for each type of media. Use **Open output folder** to inspect the files. Check the log for skipped crops or missing scores.
+When the export finishes, WingSeek shows how many files it exported for each type of media. Use Open output folder to inspect the files. Check the log for skipped crops or missing scores.
 
 <img src="images/export-complete.png" alt="Confirmation showing one annotated clip and ten exported crops">
 
@@ -57,9 +57,9 @@ Each crop filename includes the frame number, track ID and video ID. The combine
 
 ## Reopen an export
 
-Keep the `data` folder intact. **Load** its `all_events_<video_id>.csv` in Review to recover the full event table, including annotations outside the export selection. The motion log contains frame-level detections and bounding boxes. The sequence predictions file is included when available.
+Keep the `data` folder intact. Load its `all_events_<video_id>.csv` in Review to recover the full event table, including annotations outside the export selection. The motion log contains frame-level detections and bounding boxes. The sequence predictions file is included when available.
 
-**Keep the original source video.** Review still needs it for playback and subsequent exports. If it has moved, point WingSeek to its new location.
+Keep the original source video. Review still needs it for playback and subsequent exports. If it has moved, point WingSeek to its new location.
 
 ---
 
