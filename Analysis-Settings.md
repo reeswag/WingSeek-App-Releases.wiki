@@ -12,22 +12,21 @@ Choose Input directory to scan a folder. Give recordings distinct names, such as
 
 ## CSV
 
-Choose Input CSV and set Base video directory to the folder from which relative paths start.
+On Home, select CSV and choose your file under Input CSV. Set Base video directory to the folder that contains the `north` and `south` folders in this example.
 
-<img src="images/csv-input.png" alt="CSV mode showing the input list and base video directory" width="925">
+WingSeek includes a blank `input.csv` template in the app’s `input` directory. It already contains the `input`, `output` and `start_time` headers. Add one row per recording. You can leave `start_time` blank, as shown in the third row.
 
-For example, save the following as `batch.csv`. Use one row per recording.
-
-```csv
-input,output,start_time
-north/part01.mp4,Camera01,21:30:00
-north/part02.mp4,Camera02,21:30:03.500
-south/part03.mp4,Camera03,
-```
+| input | output | start_time |
+| --- | --- | --- |
+| north/part01.mp4 | Camera01 | 21:30:00 |
+| north/part02.mp4 | Camera02 | 21:30:03.500 |
+| south/part03.mp4 | Camera03 | |
 
 - input is an absolute path or a path relative to the base video directory.
 - output is a unique video ID used to name the results folder. Keep this ID stable when reopening results.
-- start_time is optional. Use `HH:MM`, `HH:MM:SS` or `HH:MM:SS.mmm`. A value overrides saved or imported Review times for that recording each time you launch or reload the events CSV. Leave it blank to use the saved time or the midnight default.
+- `start_time` is optional. Leave the cell blank or omit the column to [[set the start time later in Review|Review-Workflow#set-the-clock]]. WingSeek uses the saved time if available and defaults to `00:00:00` otherwise.
+
+To enter a start time in the CSV, use `HH:MM`, `HH:MM:SS` or `HH:MM:SS.mmm`. A value in the CSV overrides saved or imported times for that recording whenever you open Review or reload the events CSV.
 
 The alternative headers `input_path,video_id,start_time` also work. Check the CSV in a text editor if a spreadsheet removes leading zeros or fractional seconds.
 
