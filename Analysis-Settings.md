@@ -24,9 +24,11 @@ WingSeek includes a blank `input.csv` template in the app’s `input` directory.
 
 - input is an absolute path or a path relative to the base video directory.
 - output is a unique video ID used to name the results folder. Keep this ID stable when reopening results.
-- `start_time` is optional. Leave the cell blank or omit the column to [[set the start time later in Review|Review-Workflow#set-the-clock]]. WingSeek uses the saved time if available and defaults to `00:00:00` otherwise.
+- `start_time` is optional. Enter the recording’s start time as `HH:MM`, `HH:MM:SS` or `HH:MM:SS.mmm`. You can leave individual cells blank or omit the column.
 
-To enter a start time in the CSV, use `HH:MM`, `HH:MM:SS` or `HH:MM:SS.mmm`. A value in the CSV overrides saved or imported times for that recording whenever you open Review or reload the events CSV.
+The [[Motion Tuner|Motion-Tuner#seeking]] automatically sets the preview clock, Start Time and Seek for each recording. In the example above, Camera01 starts at `21:30:00` and Camera02 at `21:30:03.500`. Camera03 uses elapsed video time because its cell is blank.
+
+In [[Review|Review-Workflow#set-the-clock]], a CSV start time overrides saved or imported times whenever you open Review or reload the events CSV. If the cell is blank or the column is missing, Review uses the saved time or defaults to `00:00:00`. You can set the time later in Review.
 
 The alternative headers `input_path,video_id,start_time` also work. Check the CSV in a text editor if a spreadsheet removes leading zeros or fractional seconds.
 

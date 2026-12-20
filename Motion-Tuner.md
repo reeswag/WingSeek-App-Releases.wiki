@@ -73,6 +73,8 @@ Choose Apply settings to update the preview or Keep current settings to leave it
 
 ## Key bindings
 
+These shortcuts apply when the video preview has focus.
+
 | Key | Action |
 | --- | --- |
 | Space | Pause or resume playback |
@@ -91,10 +93,33 @@ Seeking while paused updates the displayed frame and keeps playback paused. If a
 
 <img src="images/motion-seek.png" alt="Motion Tuner start time, seek and playback controls" width="722">
 
-- Start Time — Enter the clock time at which the video began, such as `21:30:00`. This lets the tuner display and seek using real clock times. It does not trim the video or change where extraction begins.
-- Seek — Jump to a specific point in the preview. Without a Start Time, enter elapsed video time, such as `00:05:00` for five minutes in. With a Start Time set, enter the corresponding clock time, such as `21:35:00`. The preview pauses at the selected position. Press Space to resume playback.
+Click Seek to jump to a frame. The dialog opens at the time of the displayed frame.
 
-Both accept `HH:MM`, `HH:MM:SS`, or `HH:MM:SS.mmm`.
+If the recording has a `start_time` in the [[input CSV|Analysis-Settings#csv]], the tuner sets the preview clock and fills in Start Time automatically. Seek uses the camera’s clock straight away. If the cell is blank or the column is missing, Seek uses elapsed video time until you set Start Time. Each recording starts with its own settings.
+
+Both dialogs have separate Hours, Minutes, Seconds and Milliseconds fields. Type a value or use ↑ and ↓ to adjust it. Press Tab to move to the next field. Leave Milliseconds at `000` for whole seconds.
+
+- Enter or OK accepts the time and returns to the tuner. Extraction does not start.
+- Esc or Cancel closes the dialog without changing the time or cancelling analysis.
+- After a seek, the preview stays paused. Press Space to resume playback.
+
+### Seek by elapsed time
+
+Without a start time, enter the time since the beginning of the video. For example, to jump five minutes and 320 milliseconds into the recording, enter `00:05:00.320`.
+
+<img src="images/motion-seek-elapsed.png" alt="Elapsed video time with 00 hours, 05 minutes, 00 seconds and 320 milliseconds" width="375">
+
+### Set the recording start time
+
+Click Start Time to enter or adjust the recording’s start time. In this example, the camera started at `21:30:00`. Changes apply only to the current preview. They do not change the input CSV, the clock in Review or where extraction begins. To keep a correction for future runs, edit the recording’s `start_time` in the CSV.
+
+<img src="images/motion-start-time.png" alt="Recording start time set to 21 hours, 30 minutes, 00 seconds and 000 milliseconds" width="375">
+
+### Seek by clock time
+
+With a start time from the CSV or the Start Time dialog, click Seek to enter a recording clock time. To reach the same frame as in the elapsed time example, enter `21:35:00.320`.
+
+<img src="images/motion-seek-clock.png" alt="Recording clock time set to 21 hours, 35 minutes, 00 seconds and 320 milliseconds" width="375">
 
 ## Video tab
 

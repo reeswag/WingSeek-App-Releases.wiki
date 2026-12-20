@@ -2,9 +2,16 @@
 
 ## Set the clock
 
-Missing start times default to `00:00:00`. In that case, the clock shows elapsed time. If the camera started at 21:30, click Start Time, choose the Video ID, enter `21:30:00` and click OK. An event 2 minutes 54 seconds into that recording will then read `21:32:54`.
+If a recording has no start time, the clock starts at `00:00:00` and shows elapsed time.
 
-<img src="images/start-time.png" alt="Set a start time for one camera or apply the time to all video IDs">
+1. Click Start Time below the video.
+2. Choose the Video ID. The fields show the recording’s current start time.
+3. Enter the hours, minutes, seconds and milliseconds. Use the ↑ and ↓ keys to adjust a value and Tab to move to the next field.
+4. Click OK or press Enter to save. Press Esc to cancel.
+
+<img src="images/start-time.png" alt="Review Start Time dialog for MVI_0030 with Hours set to 21, Minutes to 30, Seconds to 00 and Milliseconds to 000">
+
+In this example, the camera started at `21:30:00`. An event 2 minutes 54 seconds into the recording appears at `21:32:54`.
 
 Use Apply to all video IDs only if the cameras started together. To synchronise cameras from a shared event, choose All videos, select one corresponding event per recording and click Align events. This adjusts the video start times to give those events the same clock time.
 
