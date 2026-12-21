@@ -373,6 +373,7 @@ button{display:none}
 <ul>
 <li>Sensitivity — Controls how readily movement is detected. High captures subtler movement. Low rejects more background variation.</li>
 <li>Noise Reduction — Removes small speckles from detections. Higher settings reduce noise but may also remove small or distant animals.</li>
+<li>Process in Greyscale — Uses brightness to detect movement.</li>
 <li>Minimum Object Size — Rejects detections below the selected area. Increase it to exclude tiny noise. Decrease it to retain smaller animals.</li>
 <li>Maximum Object Size — Rejects detections above the selected area. Lower it to exclude large moving objects. Select None to disable either size limit.</li>
 <li>Tracking Distance — Controls how far an object can move between detections while remaining linked to the same track. Larger values accommodate faster movement but can incorrectly join nearby objects.</li>
@@ -381,6 +382,10 @@ button{display:none}
 <li>Playback Speed — Changes preview speed only. It does not affect extraction.</li>
 </ul>
 <p>The Basic and Advanced controls stay in sync. For example, changing Sensitivity on the Basic tab immediately updates the variance threshold on the Advanced tab.</p>
+<h2 id="Motion-Tuner--greyscale-processing">Greyscale processing</h2>
+<p>Process in Greyscale is on by default on the Basic tab. Leave it on for infrared and monochrome thermal footage. Processing time varies by recording but expect a ~30% speedup vs colour processing.</p>
+<p>For thermal video with a colour palette, try turning Process in Greyscale off. Colour processing can help distinguish a bat from a background of similar brightness when their colours differ. Compare the same flight in both modes before choosing. If you have enabled video adjustments, WingSeek still uses brightness alone for motion detection.</p>
+<p>This setting applies to the preview, Auto Tune and motion extraction. Saved footage keeps its original colours.</p>
 <h2 id="Motion-Tuner--auto-tune">Auto Tune</h2>
 <p>Auto Tune adjusts Sensitivity (variance threshold) and Noise Reduction (kernel size). It keeps your object size limits, tracking settings, mask and video adjustments. Depending on the recording, it can recommend either higher or lower sensitivity.</p>
 <h3 id="Motion-Tuner--select-reference-tracks">Select reference tracks</h3>

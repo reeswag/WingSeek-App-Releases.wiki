@@ -17,6 +17,7 @@ Choose a starting profile on Home or change it on the Basic tab. On Home, Browse
 
 - Sensitivity — Controls how readily movement is detected. High captures subtler movement. Low rejects more background variation.
 - Noise Reduction — Removes small speckles from detections. Higher settings reduce noise but may also remove small or distant animals.
+- Process in Greyscale — Uses brightness to detect movement.
 - Minimum Object Size — Rejects detections below the selected area. Increase it to exclude tiny noise. Decrease it to retain smaller animals.
 - Maximum Object Size — Rejects detections above the selected area. Lower it to exclude large moving objects. Select None to disable either size limit.
 - Tracking Distance — Controls how far an object can move between detections while remaining linked to the same track. Larger values accommodate faster movement but can incorrectly join nearby objects.
@@ -25,6 +26,14 @@ Choose a starting profile on Home or change it on the Basic tab. On Home, Browse
 - Playback Speed — Changes preview speed only. It does not affect extraction.
 
 The Basic and Advanced controls stay in sync. For example, changing Sensitivity on the Basic tab immediately updates the variance threshold on the Advanced tab.
+
+## Greyscale processing
+
+Process in Greyscale is on by default on the Basic tab. Leave it on for infrared and monochrome thermal footage. Processing time varies by recording but expect a ~30% speedup vs colour processing.
+
+For thermal video with a colour palette, try turning Process in Greyscale off. Colour processing can help distinguish a bat from a background of similar brightness when their colours differ. Compare the same flight in both modes before choosing. If you have enabled video adjustments, WingSeek still uses brightness alone for motion detection.
+
+This setting applies to the preview, Auto Tune and motion extraction. Saved footage keeps its original colours.
 
 ## Auto Tune
 
